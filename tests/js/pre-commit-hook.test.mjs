@@ -54,7 +54,7 @@ exit 91
         run: () => spawnSync('/bin/bash', [path.join(packageRoot, '.githooks/pre-commit')], {
             cwd: packageRoot,
             encoding: 'utf8',
-            env: {...process.env, PATH: `${binRoot}:/usr/bin:/bin`, SMS_MANAGER_HOOK_TEST_LOG: logPath},
+            env: {...process.env, BASH_ENV: '', PATH: `${binRoot}:/usr/bin:/bin`, SMS_MANAGER_HOOK_TEST_LOG: logPath},
         }),
         log: () => { try { return readFileSync(logPath, 'utf8'); } catch { return ''; } },
         snapshot,

@@ -227,6 +227,7 @@ wait "$descendant"
         executable(path.join(bin, 'composer'), childBody);
         command = '/bin/bash';
         args = [path.join(packageRoot, 'scripts/composer-audit')];
+        environment.BASH_ENV = '';
         environment.PATH = `${bin}:/usr/bin:/bin`;
         environment.TMPDIR = temporaryRoot;
     } else {
@@ -292,7 +293,7 @@ exit 73
         root,
         log,
         resources,
-        run: () => spawnSync('/bin/bash', ['scripts/act-quality-gates'], {cwd: root, encoding: 'utf8', env: {...process.env, PATH: `${bin}:/usr/bin:/bin`, SMS_MANAGER_ACT_LOG: log, SMS_MANAGER_ACT_RESOURCES: resources}}),
+        run: () => spawnSync('/bin/bash', ['scripts/act-quality-gates'], {cwd: root, encoding: 'utf8', env: {...process.env, BASH_ENV: '', PATH: `${bin}:/usr/bin:/bin`, SMS_MANAGER_ACT_LOG: log, SMS_MANAGER_ACT_RESOURCES: resources}}),
         cleanup: () => rmSync(root, {recursive: true, force: true}),
     };
 }
@@ -305,8 +306,9 @@ test('aggregate declares every package constituent exactly once', () => {
     assert.deepEqual(declared.map(({id}) => id), expectedIds);
     assert.equal(new Set(declared.map(({family}) => family)).size, expectedIds.length);
     assert.doesNotMatch(JSON.stringify(declared), /php-8[245]|postgres|browser|live-provider/i);
-    assert.equal(composer.require['craftcms/cms'], '^5.11');
-    assert.equal(composer.require['lindemannrock/craft-plugin-base'], '^5.39.0');
+    assert.equal(composer.require['craftcms/cms'], '^5.12.3');
+    assert.equal(composer.require['lindemannrock/craft-plugin-base'], '^5.40');
+    assert.equal(composer.require['lindemannrock/craft-logging-library'], '^5.21');
     assert.equal(composer.scripts.test, 'bash scripts/run-tests');
     assert.equal(composer.scripts['test:direct'], 'phpunit --colors=always');
     assert.deepEqual(composer.scripts['ci:full'], ['@ci', '@test']);
