@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.19.0](https://github.com/LindemannRock/craft-sms-manager/compare/v5.18.1...v5.19.0) - 2026-11-28
+
+
+### Fixed
+
+* **deps:** require Base 5.40 and Logging Library 5.21 ([394ceec](https://github.com/LindemannRock/craft-sms-manager/commit/394ceec5ae0c74968e4ebd1c87f067771d41c46c))
+
 ## [5.18.1](https://github.com/LindemannRock/craft-sms-manager/compare/v5.18.0...v5.18.1) - 2026-10-16
 
 
