@@ -184,7 +184,7 @@ final class DisposableCraftProject
         if (!symlink($this->vendorRoot, $this->projectRoot . '/vendor')) {
             throw new \RuntimeException('Unable to link the explicit fixture vendor root.');
         }
-        $this->writeFile('bootstrap.php', "<?php\ndefine('CRAFT_BASE_PATH', __DIR__);\ndefine('CRAFT_VENDOR_PATH', CRAFT_BASE_PATH . '/vendor');\nrequire CRAFT_VENDOR_PATH . '/autoload.php';\nif (class_exists(Dotenv\\Dotenv::class)) { Dotenv\\Dotenv::createUnsafeMutable(CRAFT_BASE_PATH)->safeLoad(); }\n");
+        $this->writeFile('bootstrap.php', "<?php\ndefine('YII_ENV', 'test');\ndefine('CRAFT_BASE_PATH', __DIR__);\ndefine('CRAFT_VENDOR_PATH', CRAFT_BASE_PATH . '/vendor');\nrequire CRAFT_VENDOR_PATH . '/autoload.php';\nif (class_exists(Dotenv\\Dotenv::class)) { Dotenv\\Dotenv::createUnsafeMutable(CRAFT_BASE_PATH)->safeLoad(); }\n");
         $this->writeFile('craft', "#!/usr/bin/env php\n<?php\nrequire __DIR__ . '/bootstrap.php';\n\$app = require CRAFT_VENDOR_PATH . '/craftcms/cms/bootstrap/console.php';\nexit(\$app->run());\n");
         chmod($this->projectRoot . '/craft', 0700);
         // Installation/bootstrap commands have no reason to make HTTP requests.

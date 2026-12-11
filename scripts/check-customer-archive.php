@@ -313,7 +313,7 @@ PHP;
 
     private function writeCraftProject(string $root): void
     {
-        $this->write($root . '/bootstrap.php', "<?php\ndefine('CRAFT_BASE_PATH', __DIR__);\ndefine('CRAFT_VENDOR_PATH', CRAFT_BASE_PATH . '/vendor');\nrequire CRAFT_VENDOR_PATH . '/autoload.php';\nif (class_exists(Dotenv\\Dotenv::class)) { Dotenv\\Dotenv::createUnsafeMutable(CRAFT_BASE_PATH)->safeLoad(); }\n");
+        $this->write($root . '/bootstrap.php', "<?php\ndefine('YII_ENV', 'test');\ndefine('CRAFT_BASE_PATH', __DIR__);\ndefine('CRAFT_VENDOR_PATH', CRAFT_BASE_PATH . '/vendor');\nrequire CRAFT_VENDOR_PATH . '/autoload.php';\nif (class_exists(Dotenv\\Dotenv::class)) { Dotenv\\Dotenv::createUnsafeMutable(CRAFT_BASE_PATH)->safeLoad(); }\n");
         $this->write($root . '/craft', "#!/usr/bin/env php\n<?php\nrequire __DIR__ . '/bootstrap.php';\n\$app = require CRAFT_VENDOR_PATH . '/craftcms/cms/bootstrap/console.php';\nexit(\$app->run());\n");
         chmod($root . '/craft', 0700);
         $this->write($root . '/config/guzzle.php', "<?php\nreturn ['handler' => static function(\$request) { if (str_ends_with(\$request->getUri()->getPath(), '/cms-licenses')) { throw new \\RuntimeException('Intercepted license check; real requests=0'); } fwrite(STDERR, 'Forbidden network fallback; real requests=0'); exit(90); }];\n");
