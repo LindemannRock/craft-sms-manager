@@ -2,6 +2,10 @@
 
 Common issues and how to resolve them. For failed sends, check **SMS Manager → Logs → SMS** for a safe failure category, optional HTTP status, and correlation reference. **SMS Manager → Logs → System** carries the matching reference without storing the full recipient or message. See [Logging](logging.md) for log levels, files, and access permissions.
 
+## Why are some labels still in English after I select Bokmål?
+
+Check that your account **Language** is Norwegian Bokmål. Changing the formatting locale alone leaves the interface language unchanged. If you use custom translations, check the [Bokmål override path](translations.md) for this plugin. Shared controls use `translations/nb/lindemannrock-base.php`.
+
 ## Messages aren't sending
 
 Work through these in order:

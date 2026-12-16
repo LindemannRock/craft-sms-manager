@@ -17,9 +17,11 @@ Use SMS Manager in the Control Panel language your team already works in, or ove
 | Japanese | `ja` |
 | Swedish | `sv` |
 | Danish | `da` |
-| Norwegian | `no` |
+| Norwegian Bokmål | `nb` (also `no`) |
 
 Translations are automatically applied based on the user's preferred language in Craft's Control Panel settings.
+
+Choose **Norwegian Bokmål** in your Craft account. For custom wording in the control panel, use `translations/nb/sms-manager.php`. Sites using `nb-NO` also fall back to `nb`. Existing `no` and `no-NO` sites keep their `no` overrides. Nynorsk (`nn`) is a separate language.
 
 ## Overriding translations
 
