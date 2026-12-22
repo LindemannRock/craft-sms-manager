@@ -1,4 +1,4 @@
-name: CI
+name: SMS Manager CI
 
 on:
   pull_request:
