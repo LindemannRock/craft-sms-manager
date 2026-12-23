@@ -8,6 +8,7 @@ import test from 'node:test';
 const pluginRoot = path.resolve(import.meta.dirname, '../..');
 const gatePath = path.join(pluginRoot, 'scripts/quality-gate.mjs');
 const expectedIds = [
+    'php-diagnostics',
     'composer-validation',
     'composer-audit',
     'php-quality',

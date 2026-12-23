@@ -18,6 +18,12 @@ const sourceVendorRoot = insideDdev
 
 const constituents = [
     {
+        id: 'php-diagnostics',
+        family: 'php-compiler',
+        standalone: ['composer', ['check-php-diagnostics']],
+        workspace: ['ddev', ['exec', 'cd plugins/sms-manager && composer check-php-diagnostics']],
+    },
+    {
         id: 'composer-validation',
         family: 'composer-platform-dependencies',
         standalone: ['bash', ['scripts/validate-composer']],
