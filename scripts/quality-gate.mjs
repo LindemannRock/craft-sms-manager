@@ -36,6 +36,11 @@ const constituents = [
         workspace: ['ddev', ['exec', 'cd plugins/sms-manager && bash scripts/composer-audit']],
     },
     {
+        id: 'generated-asset-parity',
+        family: 'generated-source-dist',
+        standalone: ['npm', ['run', 'test:build-parity']],
+    },
+    {
         id: 'php-quality',
         family: 'php-static-style',
         standalone: ['composer', ['ci']],
@@ -65,11 +70,6 @@ const constituents = [
         id: 'transport-release-javascript',
         family: 'transport-administration-javascript',
         standalone: ['npm', ['run', 'test:transport']],
-    },
-    {
-        id: 'generated-asset-parity',
-        family: 'generated-source-dist',
-        standalone: ['npm', ['run', 'test:build-parity']],
     },
     {
         id: 'customer-archive',
