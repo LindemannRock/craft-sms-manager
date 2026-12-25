@@ -1062,6 +1062,7 @@ class AnalyticsController extends Controller
             format: $format,
             filename: $filename,
             excelOptions: [
+                'literalStrings' => true,
                 'sheetTitle' => Craft::t('sms-manager', 'Analytics'),
             ],
         );

@@ -39,6 +39,8 @@ Sort by date, recipient, status, language, or provider. The list paginates at yo
 
 Click **Export** to download logs as CSV, JSON, or Excel (whichever formats are enabled). The export honors your current date range, or — if you've selected specific rows — exports just those. Column headings and fallback values use the active Control Panel language. Columns: Date, Recipient, Message, Language, Status, Provider, Sender ID, Source, Message ID, Error, and Provider Response. Exporting requires the **Export SMS logs** permission.
 
+Excel keeps recipients, sender IDs, messages, provider message IDs and response text as written. A phone number keeps its leading `+` and an ID like `1E5` stays searchable as `1E5`.
+
 ## Deleting logs
 
 With the **Delete SMS logs** permission you can delete a single log, delete selected logs in bulk, or clear everything at once. To wipe all logs from the maintenance tools instead, use **Utilities → SMS Manager → Clear all SMS logs**.

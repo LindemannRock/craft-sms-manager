@@ -2,6 +2,10 @@
 
 Common issues and how to resolve them. For failed sends, check **SMS Manager → Logs → SMS** for a safe failure category, optional HTTP status, and correlation reference. **SMS Manager → Logs → System** carries the matching reference without storing the full recipient or message. See [Logging](logging.md) for log levels, files, and access permissions.
 
+## Why did Excel drop the plus sign from a recipient?
+
+Older exports could turn a phone number into a number cell. Check the original recipient in **Logs → SMS**. Update the plugin and its LindemannRock Base dependency together, then download a fresh Excel file. Older workbooks cannot recover the original text. If Excel export rejects a value it cannot preserve, use JSON if enabled.
+
 ## Why are some labels still in English after I select Bokmål?
 
 Check that your account **Language** is Norwegian Bokmål. Changing the formatting locale alone leaves the interface language unchanged. If you use custom translations, check the [Bokmål override path](translations.md) for this plugin. Shared controls use `translations/nb/lindemannrock-base.php`.

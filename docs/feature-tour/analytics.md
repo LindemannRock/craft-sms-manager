@@ -55,6 +55,8 @@ When a message is sent with a source plugin handle, SMS Manager records it on th
 
 Click **Export** to download the current filtered view as CSV, JSON, or Excel (whichever formats are enabled in [Configuration](../get-started/configuration.md#base-display-and-export-overrides)). Export headings and presentation values use the active Control Panel language. Exports include language, content-derived encoding, source, Unicode character count, and SMS segment count. Historical unavailable facts are written as the localized **Unknown** value. Exporting requires the **Export analytics** permission.
 
+In Excel you can sum delivery counts, character counts and segments directly. **Unknown** stays text so you can distinguish missing history from a measured zero.
+
 ## Turning analytics on or off
 
 Analytics is on by default and controlled by `enableAnalytics`. When off, no analytics events are recorded, the section is hidden, and future recurring analytics cleanup is cancelled.

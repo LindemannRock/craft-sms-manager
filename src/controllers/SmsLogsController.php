@@ -472,6 +472,7 @@ class SmsLogsController extends Controller
             filename: $filename,
             dateColumns: $dateColumns,
             excelOptions: [
+                'literalStrings' => true,
                 'sheetTitle' => Craft::t('sms-manager', 'SMS Logs'),
             ],
         );
