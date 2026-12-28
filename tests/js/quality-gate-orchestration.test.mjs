@@ -308,8 +308,8 @@ test('aggregate declares every package constituent exactly once', () => {
     assert.equal(new Set(declared.map(({family}) => family)).size, expectedIds.length);
     assert.doesNotMatch(JSON.stringify(declared), /php-8[245]|postgres|browser|live-provider/i);
     assert.equal(composer.require['craftcms/cms'], '^5.12.7');
-    assert.equal(composer.require['lindemannrock/craft-plugin-base'], '^5.43.0');
-    assert.equal(composer.require['lindemannrock/craft-logging-library'], '^5.21.3');
+    assert.equal(composer.require['lindemannrock/craft-plugin-base'], '^5.44.0');
+    assert.equal(composer.require['lindemannrock/craft-logging-library'], '^5.21.4');
     assert.equal(composer.scripts.test, 'bash scripts/run-tests');
     assert.equal(composer.scripts['test:direct'], 'phpunit --colors=always');
     assert.deepEqual(composer.scripts['ci:full'], ['@ci', '@test']);
