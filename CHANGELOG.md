@@ -1,6 +1,6 @@
 # Changelog
 
-## [5.19.2](https://github.com/LindemannRock/craft-sms-manager/compare/v5.19.1...v5.19.2) (2026-12-29)
+## [5.19.2](https://github.com/LindemannRock/craft-sms-manager/compare/v5.19.1...v5.19.2) - 2026-12-29
 
 
 ### Fixed
