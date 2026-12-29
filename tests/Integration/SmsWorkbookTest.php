@@ -20,7 +20,7 @@ use lindemannrock\smsmanager\tests\TestCase;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 
 /**
- * @since 5.20.0
+ * @since 5.19.2
  */
 final class SmsWorkbookTest extends TestCase
 {
