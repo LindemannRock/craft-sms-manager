@@ -1,5 +1,16 @@
 # Changelog
 
+## [5.19.2](https://github.com/LindemannRock/craft-sms-manager/compare/v5.19.1...v5.19.2) - 2026-12-29
+
+
+### Fixed
+
+* **cp:** display Norwegian Bokmål for Craft accounts ([7641a65](https://github.com/LindemannRock/craft-sms-manager/commit/7641a65ca7ea9e5400182c06d4850a8edb8ea97b))
+* **cp:** preserve header action order on narrow screens ([8dd4d62](https://github.com/LindemannRock/craft-sms-manager/commit/8dd4d628e77e4af5ba7b7e8637565f81e8864450))
+* **deps:** require Base 5.44.0 and Logging Library 5.21.4 ([d3d1ab3](https://github.com/LindemannRock/craft-sms-manager/commit/d3d1ab376e72ca7ef6c7dde508390c4bbe9485d0))
+* **deps:** require Craft 5.12.7 ([cbdcd7e](https://github.com/LindemannRock/craft-sms-manager/commit/cbdcd7e931b8943b3cd75a867d58feafdc75bb21))
+* **logs:** preserve phone numbers and message text in Excel exports ([c622a16](https://github.com/LindemannRock/craft-sms-manager/commit/c622a16f02f10a4865106042044c00323bcd646a))
+
 ## [5.19.1](https://github.com/LindemannRock/craft-sms-manager/compare/v5.19.0...v5.19.1) - 2026-12-11
 
 
